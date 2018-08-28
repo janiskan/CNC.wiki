@@ -1,1 +1,0 @@
-Sveicināti manā vietnē1
