@@ -1,1 +1,1 @@
-Welcome to the CNC wiki!
+Sveicināti CNC wiki!
